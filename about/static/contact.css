@@ -1,0 +1,27 @@
+.contact{
+    height: 100%;
+    width: 75%;
+    margin-left: 100px;
+    margin-left: 150px;
+
+
+    & h1{
+        text-align: center;
+        text-decoration-style: double;
+        text-decoration-line: underline;
+        text-decoration-color: green;
+    }
+    
+    & li{
+        font-size: larger;
+    }
+    & p{
+        font-size: larger;
+    }
+
+    & a{
+        text-decoration: none;
+        color: black;
+    }
+
+}

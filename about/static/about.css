@@ -1,0 +1,26 @@
+.about{
+    display: grid;
+    justify-content: space-evenly;
+    height: 140%;
+    width: 70%;
+    margin-left: 200px;
+ 
+    & h1{
+        text-align: center;
+        text-decoration-style: solid;
+        text-decoration-line: underline;
+        text-decoration-color: green;
+    }
+
+    & h4{
+        font-size: x-large;
+    }
+
+    & li{
+        font-size: larger
+    }
+    & p{
+        font-size: larger;
+    }
+}
+

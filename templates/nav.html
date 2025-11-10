@@ -1,0 +1,17 @@
+{% load static %}
+
+<section class="navbar">
+    <article class="half1">
+        <img src="{% static 'my_image.png' %}" alt="Khyathi">
+        <span><b><a href="{% url 'home'%}" style="text-decoration: none; color: black;">KHYATHI</a></b></span>
+    </article>
+    <article class="half2">
+
+    </article>
+    <article class="half3">
+        <a href="{% url 'home' %}"><strong>HOME</strong></a>
+        <a href="{% url 'about' %}"><strong>ABOUT</strong></a>
+        <a href="{% url 'projects' %}"><strong>PROJECTS</strong></a>
+        <a href="{% url 'contact' %}"><strong>CONTACT</strong></a>
+    </article>
+</section>
